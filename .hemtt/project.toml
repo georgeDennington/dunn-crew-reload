@@ -1,0 +1,17 @@
+name = "Dunn Crew Reload"
+prefix = "dunn"
+author = "Dunn"
+mainprefix = "z"
+
+[version]
+major = 1
+minor = 0
+patch = 0
+git_hash = 0
+
+[hemtt.launch.default]
+workshop = [
+    "450814997",  # CBA_A3
+    "463939057",  # ACE3
+]
+mission = "crew_reload.Stratis"

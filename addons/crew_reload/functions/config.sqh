@@ -1,0 +1,10 @@
+// Reload seat permissions per vehicle.
+// ["VehicleClass", "*"]           — any seat can reload any weapon
+// ["VehicleClass", [[0,1]]]       — only turret [0,1] can reload
+// ["VehicleClass", [[0],[0,1]]]   — turrets [0] and [0,1] can reload
+// Vehicles not listed default to "*" (any seat).
+
+#define __RELOAD_SEATS [\
+    ["B_MBT_01_cannon_F", "*"],\
+    ["O_MBT_02_cannon_F", "*"],\
+    ["I_MBT_03_cannon_F", "*"]]
